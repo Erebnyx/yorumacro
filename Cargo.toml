@@ -1,0 +1,22 @@
+[package]
+name = "yorumacro"
+version = "2.0.0"
+edition = "2024"
+license = "MIT"
+description = "Windows macro recorder and player bound to a single target window"
+publish = false
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "clipboard"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+windows-sys = { version = "0.101.0", features = [
+  "Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_Security",
+  "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_System_Threading",
+  "Win32_UI_Controls_Dialogs", "Win32_UI_HiDpi", "Win32_UI_Input_Ime", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

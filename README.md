@@ -4,7 +4,7 @@
 
 *Free, open-source, portable macro recorder for Windows, bound to a single target window. Written in Rust. The interface is in Traditional Chinese.*
 
-### [下載最新版](https://github.com/DKDSolomon/yorumacro/releases/latest)
+### [下載最新版](https://github.com/Erebnyx/yorumacro/releases/latest)
 
 ![Yorumacro 主畫面](docs/main.png)
 
@@ -18,7 +18,7 @@
 
 ## 快速上手
 
-1. 到[下載頁](https://github.com/DKDSolomon/yorumacro/releases/latest)下載 exe，雙擊開啟，不用安裝。
+1. 到[下載頁](https://github.com/Erebnyx/yorumacro/releases/latest)下載 exe，雙擊開啟，不用安裝。
 2. 先開好目標程式，在「目標」選它的視窗。
 3. 按「記點」，把滑鼠指到位置後按 **P**，依序記下每一個點。也可以按「完整錄製」直接操作一遍。
 4. 按「開啟待命」，切到目標視窗按 **N** 開始，再按一次停止。
